@@ -20,7 +20,7 @@ jobs:
         run: python scripts/verify_skills.py
 
       - name: Syntax-check studio Python helpers
-        run: python -m py_compile scripts/verify_skills.py scripts/new_shot.py scripts/new_asset.py scripts/new_episode.py
+        run: python -m py_compile scripts/verify_skills.py scripts/new_shot.py scripts/new_asset.py scripts/new_episode.py scripts/generate_voices.py
 
       - name: Check JSON configs
         run: python -m json.tool config/studio.json > /dev/null

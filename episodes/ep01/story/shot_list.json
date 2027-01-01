@@ -5,6 +5,8 @@
   "aspect_ratio": "9:16",
   "resolution": [1080, 1920],
   "style": "stylized_npr_eevee",
+  "total_frames": 276,
+  "total_duration_s": 11.5,
   "shots": [
     {
       "id": "sh010",
@@ -14,9 +16,10 @@
       "characters": ["CHR_Pip"],
       "props": ["PRP_CoffeeMug"],
       "dialogue_ids": ["line_001"],
+      "audio_start_frame": 13,
       "frame_start": 1,
-      "frame_end": 144,
-      "status": "planned"
+      "frame_end": 84,
+      "status": "timed"
     },
     {
       "id": "sh020",
@@ -26,9 +29,10 @@
       "characters": ["CHR_Pip"],
       "props": ["PRP_CoffeeMug"],
       "dialogue_ids": ["line_002"],
-      "frame_start": 145,
-      "frame_end": 312,
-      "status": "planned"
+      "audio_start_frame": 99,
+      "frame_start": 85,
+      "frame_end": 180,
+      "status": "timed"
     },
     {
       "id": "sh030",
@@ -38,9 +42,10 @@
       "characters": ["CHR_Pip"],
       "props": ["PRP_CoffeeMug"],
       "dialogue_ids": ["line_003"],
-      "frame_start": 313,
-      "frame_end": 456,
-      "status": "planned"
+      "audio_start_frame": 193,
+      "frame_start": 181,
+      "frame_end": 276,
+      "status": "timed"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "episode": "ep01",
   "fps": 24,
-  "voice_engine": "piper_or_kokoro_tbd",
+  "voice_engine": "piper:en_US-ryan-medium",
   "lines": [
     {
       "id": "line_001",
@@ -10,7 +10,10 @@
       "emotion": "sleepy",
       "text": "Five more minutes... I'm still rebooting.",
       "audio_path": "assets/audio/vo/ep01/line_001.wav",
-      "status": "pending"
+      "status": "generated",
+      "duration_s": 2.171,
+      "duration_frames": 53,
+      "length_scale": 1.18
     },
     {
       "id": "line_002",
@@ -19,16 +22,22 @@
       "emotion": "curious_startled",
       "text": "Wait... is that... espresso? Oh no, I'm not waterproof!",
       "audio_path": "assets/audio/vo/ep01/line_002.wav",
-      "status": "pending"
+      "status": "generated",
+      "duration_s": 2.507,
+      "duration_frames": 61,
+      "length_scale": 0.96
     },
     {
       "id": "line_003",
       "shot_id": "sh030",
       "speaker": "PIP",
       "emotion": "excited",
-      "text": "Okay, never mind — let's animate!",
+      "text": "Okay, never mind \u2014 let's animate!",
       "audio_path": "assets/audio/vo/ep01/line_003.wav",
-      "status": "pending"
+      "status": "generated",
+      "duration_s": 1.997,
+      "duration_frames": 48,
+      "length_scale": 0.9
     }
   ]
 }
