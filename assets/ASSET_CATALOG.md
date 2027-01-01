@@ -24,7 +24,7 @@ Master index of reusable, real-world-scale, QA-verified Blender 5.3 assets. Add 
 | `SET_Floor_Tile_2m` | `assets/architecture/floors/floor_tile_2m.blend` | `2.0 × 2.0 × 0.08` | Static (snap tile) | Pending | Building |
 | `SET_Wall_Plain_2m` | `assets/architecture/walls/wall_plain_2m.blend` | `2.0 × 0.14 × 2.7` | Static (snap wall) | Pending | Building |
 | `SET_Wall_Window_2m` | `assets/architecture/windows/wall_window_2m.blend` | `2.0 × 0.14 × 2.7` | `RIG_Wall_Window_2m` (`Sash_Slide_L/R`) + iron grille | Pass | Built & Verified |
-| `SET_Wall_Door_2m` | `assets/architecture/doors/wall_door_2m.blend` | `2.0 × 0.14 × 2.7` | `RIG_Wall_Door_2m` (`Door_Hinge` `0–110°` + `Bolt_Slide`) | Pass | Built & Verified |
+| `SET_Wall_Door_2m` | `assets/architecture/doors/wall_door_2m.blend` | `2.0 × 0.14 × 2.7` | `RIG_Wall_Door_2m` (`Door_Hinge` `LOCAL Y` `0–110°` + `Bolt_Slide`) | Pass | Built & Verified |
 | `SET_Ceiling_Plain_2m` | `assets/architecture/ceilings/ceiling_plain_2m.blend` | `2.0 × 2.0 × 0.08` | Static (snap slab w/ underside trim) | Pass | Built & Verified |
 
 ### Architecture (Freeport 4m Modular Kit)
@@ -76,6 +76,16 @@ All 5 rigs share the 28-bone **`CHR_Operator_Skeleton`**, centered at `(0, 0, 0)
 | `CTY_Building_Shop_4m` | `assets/city/buildings/building_shop_4m.blend` | `4.14 × 4.64 × 6.73` | `RIG_Shop_Shutter` (`Z` slide `0–2.10m`) + `sign_on` | Pass | Built & Verified |
 | `CTY_ElectricPole_01` | `assets/city/street_props/electric_pole_01.blend` | `2.20 × 0.75 × 8.00` | 5 named `ANCHOR_Cable_*` empties + transformer | Pass | Built & Verified |
 | `CTY_CompoundWall_4m` | `assets/city/buildings/compound_wall_4m.blend` | `4.0 × 0.44 × 2.10` | Static wall + `CTY_CompoundWall_Gate_4m` (`RIG_CompoundGate` `±110°`) | Pass | Built & Verified |
+| `CTY_Building_House_8m` | `assets/city/buildings/building_house_8m.blend` | `8.0 × 7.6 × 8.44` | `lights_on` custom prop driving warm interior windows | Pass | Built & Verified |
+| `CTY_Building_Apartment_12m` | `assets/city/buildings/building_apartment_12m.blend` | `12.0 × 9.0 × 14.66` | `lights_on` custom prop (stairwell + apt windows) | Pass | Built & Verified |
+| `CTY_Building_CornerShop_8m` | `assets/city/buildings/building_corner_shop_8m.blend` | `8.0 × 8.0 × 7.13` | `sign_on` + `lights_on` custom props (dual lit signs) | Pass | Built & Verified |
+| `CTY_Building_Warehouse_12m` | `assets/city/buildings/building_warehouse_12m.blend` | `12.0 × 10.0 × 7.65` | Industrial dock w/ steel roller bays & skylights | Pass | Built & Verified |
+
+### Sets (Assembled Environments)
+| Set | File | Contents | Asset Browser Category | Status |
+| --- | --- | --- | --- | --- |
+| `SET_City_StreetBlock_01` | `assets/sets/city_street_block_01/city_street_block_01.blend` | `163` objs (`8m` avenue + T-junction, 7 buildings, compound wall, 6 streetlights, 6 electric poles w/ sagging cables, trees/bushes, Freeport props, dusk lighting) | `Sets/City` | Built & Verified |
+| `SET_Interior_Flat_2m` | `assets/sets/interior_flat_2m/interior_flat_2m.blend` | `88` objs (`6×4m` 2-room flat: Bedroom + Living/Study, removable front wall & ceiling collections, rigged doors/windows, 10 Freeport furniture props, practical + dusk lighting) | `Sets/Interiors` | Built & Verified |
 
 ### Nature & Trees
 | Asset | File | Dimensions (m) | Rig / Controls | QA | Status |
