@@ -1,0 +1,29 @@
+{
+  "studio_name": "BlenderStudio",
+  "blender_version": "5.3",
+  "defaults": {
+    "fps": 24,
+    "resolution_x": 1920,
+    "resolution_y": 1080,
+    "resolution_percentage": 100,
+    "color_management": {
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast"
+    },
+    "units": {
+      "system": "METRIC",
+      "scale_length": 1.0
+    }
+  },
+  "naming_prefixes": {
+    "character": "CHR_",
+    "prop": "PRP_",
+    "set": "SET_",
+    "material": "MAT_",
+    "texture": "TEX_",
+    "light": "LGT_",
+    "camera": "CAM_",
+    "collection": "COL_",
+    "rig": "RIG_"
+  }
+}
