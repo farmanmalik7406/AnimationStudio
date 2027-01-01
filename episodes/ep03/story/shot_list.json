@@ -1,0 +1,122 @@
+{
+  "episode": "ep03",
+  "title": "तीसरी साँस",
+  "fps": 24,
+  "aspect_ratio": "9:16",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "style": "high_craft_stylized_3d_agx",
+  "total_frames": 3671,
+  "total_duration_s": 152.96,
+  "shots": [
+    {
+      "id": "sh010",
+      "scene": 1,
+      "description": "One-room flat intro: spinning ceiling fan shadows, milk, soap, misplaced charger, tired Rohan.",
+      "camera": "CAM_sh010",
+      "characters": [
+        "CHR_Rohan"
+      ],
+      "dialogue_ids": [
+        "line_001",
+        "line_002"
+      ],
+      "frame_start": 1,
+      "frame_end": 558,
+      "duration_s": 23.25,
+      "status": "timed"
+    },
+    {
+      "id": "sh020",
+      "scene": 1,
+      "description": "Mom morning call: sunlit flat, Rohan holds phone to ear, forced smile fades on 'shhh'.",
+      "camera": "CAM_sh020",
+      "characters": [
+        "CHR_Rohan"
+      ],
+      "dialogue_ids": [
+        "line_003",
+        "line_004",
+        "line_005",
+        "line_006",
+        "line_007"
+      ],
+      "frame_start": 559,
+      "frame_end": 1126,
+      "duration_s": 23.67,
+      "status": "timed"
+    },
+    {
+      "id": "sh030",
+      "scene": 1,
+      "description": "Night recording: lamp off, moonlit room, Rohan sets glowing REC phone next to pillow and sleeps.",
+      "camera": "CAM_sh030",
+      "characters": [
+        "CHR_Rohan"
+      ],
+      "dialogue_ids": [
+        "line_008",
+        "line_009"
+      ],
+      "frame_start": 1127,
+      "frame_end": 1494,
+      "duration_s": 15.33,
+      "status": "timed"
+    },
+    {
+      "id": "sh040",
+      "scene": 1,
+      "description": "02:13 AM hero sequence: loose diwan back plank slides open, intruder opens fridge, creeps close to mic, whispers.",
+      "camera": "CAM_sh040",
+      "characters": [
+        "CHR_Rohan",
+        "CHR_Intruder"
+      ],
+      "dialogue_ids": [
+        "line_010",
+        "line_011",
+        "line_012",
+        "line_013"
+      ],
+      "frame_start": 1495,
+      "frame_end": 2457,
+      "duration_s": 40.12,
+      "status": "timed"
+    },
+    {
+      "id": "sh050",
+      "scene": 1,
+      "description": "Daylight diwan inspection: lid propped open showing rolled mat, empty bottles, towel, and open 2-year diary.",
+      "camera": "CAM_sh050",
+      "characters": [],
+      "dialogue_ids": [
+        "line_014",
+        "line_015"
+      ],
+      "frame_start": 2458,
+      "frame_end": 3104,
+      "duration_s": 26.96,
+      "status": "timed"
+    },
+    {
+      "id": "sh060",
+      "scene": 1,
+      "description": "New city twist: calm bedroom, curtains sway, Mom SMS glows, faint breathing silhouette behind curtain.",
+      "camera": "CAM_sh060",
+      "characters": [
+        "CHR_Rohan",
+        "CHR_Intruder"
+      ],
+      "dialogue_ids": [
+        "line_016",
+        "line_017"
+      ],
+      "frame_start": 3105,
+      "frame_end": 3671,
+      "duration_s": 23.62,
+      "status": "timed"
+    }
+  ]
+}
