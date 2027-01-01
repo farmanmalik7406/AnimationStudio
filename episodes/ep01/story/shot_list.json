@@ -1,0 +1,46 @@
+{
+  "episode": "ep01",
+  "title": "Morning Spark",
+  "fps": 24,
+  "aspect_ratio": "9:16",
+  "resolution": [1080, 1920],
+  "style": "stylized_npr_eevee",
+  "shots": [
+    {
+      "id": "sh010",
+      "scene": 1,
+      "description": "Medium vertical close-up. Slumped sleepy Pip blinks awake in warm dawn rim light.",
+      "camera": "CAM_sh010",
+      "characters": ["CHR_Pip"],
+      "props": ["PRP_CoffeeMug"],
+      "dialogue_ids": ["line_001"],
+      "frame_start": 1,
+      "frame_end": 144,
+      "status": "planned"
+    },
+    {
+      "id": "sh020",
+      "scene": 1,
+      "description": "Snap reveal of oversized steaming coffee mug; Pip leans in, eyes pop wide, startled recoil.",
+      "camera": "CAM_sh020",
+      "characters": ["CHR_Pip"],
+      "props": ["PRP_CoffeeMug"],
+      "dialogue_ids": ["line_002"],
+      "frame_start": 145,
+      "frame_end": 312,
+      "status": "planned"
+    },
+    {
+      "id": "sh030",
+      "scene": 1,
+      "description": "Low-angle hero shot. Pip bounces excitedly with bright visor glow and waves toward camera.",
+      "camera": "CAM_sh030",
+      "characters": ["CHR_Pip"],
+      "props": ["PRP_CoffeeMug"],
+      "dialogue_ids": ["line_003"],
+      "frame_start": 313,
+      "frame_end": 456,
+      "status": "planned"
+    }
+  ]
+}
