@@ -1,0 +1,159 @@
+{
+  "episode": "ep02",
+  "title": "दूसरा पप्पू",
+  "fps": 24,
+  "aspect_ratio": "9:16",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "style": "stylized_npr_moody_horror_comedy",
+  "total_frames": 3040,
+  "total_duration_s": 126.67,
+  "shots": [
+    {
+      "id": "sh010",
+      "scene": 1,
+      "description": "Evening rule: warm dim room, Uncle raises finger, Pappu laughs, Uncle stays stone-faced.",
+      "camera": "CAM_sh010",
+      "characters": [
+        "CHR_Pappu",
+        "CHR_Uncle"
+      ],
+      "dialogue_ids": [
+        "line_001",
+        "line_002",
+        "line_003",
+        "line_004"
+      ],
+      "frame_start": 1,
+      "frame_end": 419,
+      "duration_s": 17.46,
+      "status": "timed"
+    },
+    {
+      "id": "sh020",
+      "scene": 1,
+      "description": "3:00 AM whisper: cold blue moonlight, red 03:00 clock, Pappu freezes on bed as whisper rises below.",
+      "camera": "CAM_sh020",
+      "characters": [
+        "CHR_Pappu"
+      ],
+      "dialogue_ids": [
+        "line_005",
+        "line_006",
+        "line_007"
+      ],
+      "frame_start": 420,
+      "frame_end": 790,
+      "duration_s": 15.46,
+      "status": "timed"
+    },
+    {
+      "id": "sh030",
+      "scene": 1,
+      "description": "Mom SMS: glowing smartphone lights Pappu pale face in eerie cyan-green glow.",
+      "camera": "CAM_sh030",
+      "characters": [
+        "CHR_Pappu"
+      ],
+      "dialogue_ids": [
+        "line_008",
+        "line_009",
+        "line_010"
+      ],
+      "frame_start": 791,
+      "frame_end": 1196,
+      "duration_s": 16.92,
+      "status": "timed"
+    },
+    {
+      "id": "sh040",
+      "scene": 1,
+      "description": "Under-bed reveal: low floor angle, phone slides under bed revealing Doosra Pappu head twisted 180 deg grinning.",
+      "camera": "CAM_sh040",
+      "characters": [
+        "CHR_DoosraPappu"
+      ],
+      "dialogue_ids": [
+        "line_011"
+      ],
+      "frame_start": 1197,
+      "frame_end": 1599,
+      "duration_s": 16.79,
+      "status": "timed"
+    },
+    {
+      "id": "sh050",
+      "scene": 1,
+      "description": "Locked door panic: Pappu pounds wooden door, muffled Uncle outside, creepy laugh echoes.",
+      "camera": "CAM_sh050",
+      "characters": [
+        "CHR_Pappu"
+      ],
+      "dialogue_ids": [
+        "line_012",
+        "line_013",
+        "line_014",
+        "line_015"
+      ],
+      "frame_start": 1600,
+      "frame_end": 2029,
+      "duration_s": 17.92,
+      "status": "timed"
+    },
+    {
+      "id": "sh060",
+      "scene": 1,
+      "description": "Cold hand on shoulder: Doosra Pappu rises behind Pappu and whispers about paying rent.",
+      "camera": "CAM_sh060",
+      "characters": [
+        "CHR_Pappu",
+        "CHR_DoosraPappu"
+      ],
+      "dialogue_ids": [
+        "line_016",
+        "line_017"
+      ],
+      "frame_start": 2030,
+      "frame_end": 2439,
+      "duration_s": 17.08,
+      "status": "timed"
+    },
+    {
+      "id": "sh070",
+      "scene": 1,
+      "description": "Morning twist: bright sunlit doorway, smiling Pappu pays rent on time, Uncle narrows eyes.",
+      "camera": "CAM_sh070",
+      "characters": [
+        "CHR_Pappu",
+        "CHR_Uncle"
+      ],
+      "dialogue_ids": [
+        "line_018",
+        "line_019"
+      ],
+      "frame_start": 2440,
+      "frame_end": 2779,
+      "duration_s": 14.17,
+      "status": "timed"
+    },
+    {
+      "id": "sh080",
+      "scene": 1,
+      "description": "Uncle 3:00 AM ending: moonlight returns, 03:00 clock, camera creeps under Uncle bed to darkness.",
+      "camera": "CAM_sh080",
+      "characters": [
+        "CHR_Uncle"
+      ],
+      "dialogue_ids": [
+        "line_020",
+        "line_021"
+      ],
+      "frame_start": 2780,
+      "frame_end": 3040,
+      "duration_s": 10.88,
+      "status": "timed"
+    }
+  ]
+}
