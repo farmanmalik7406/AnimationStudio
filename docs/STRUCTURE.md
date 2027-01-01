@@ -10,13 +10,18 @@ BlenderStudio/
 ├── .github/workflows/       # CI checks (skills, Python scripts, JSON config)
 ├── assets/                  # Reusable assets linked into shots (source of truth)
 │   ├── characters/          # Characters (rig + mesh + shape keys)
-│   ├── props/               # Hero & background props
+│   ├── props/               # Hero and background props
 │   ├── sets/                # Environments, terrain & modular kits
 │   ├── materials/           # Shared PBR/NPR shader libraries
 │   ├── geometry_nodes/      # Reusable Geometry Nodes setups
 │   ├── textures/            # Shared tileable maps, decals & HDRIs
-│   ├── audio/               # SFX, dialogue & music beds
+│   ├── audio/               # Shared audio organized into vo/, sfx/, music/
 │   └── fonts/               # Typography for titles & motion graphics
+├── episodes/                # Story, script, shot list & voice manifests per episode
+│   └── _template/           # Cloned by scripts/new_episode.py
+│       ├── story/           # synopsis.md, script.md, shot_list.json
+│       ├── voice/           # dialogue_manifest.json
+│       └── refs/            # Storyboard panels & moodboards
 ├── shots/                   # Per-sequence / per-shot production folders
 │   └── _template/           # Template cloned by scripts/new_shot.py
 │       ├── anim/            # Animation .blend files
@@ -70,6 +75,9 @@ Use **lowercase `snake_case`** for folder and file names, and **uppercase prefix
 ## Scaffolding Helpers
 
 ```powershell
+# New story / episode
+py -3.13 scripts/new_episode.py ep01 --title "First Story" --aspect 16:9
+
 # New reusable asset
 py -3.13 scripts/new_asset.py characters hero_bot
 py -3.13 scripts/new_asset.py props desk_lamp

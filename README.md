@@ -27,6 +27,9 @@ py -3.13 .agents/skills/blender-core/scripts/run_in_blender.py --which
 ## Common Commands
 
 ```powershell
+# Scaffold a new episode (story, script, shot_list.json, dialogue_manifest.json)
+py -3.13 scripts/new_episode.py ep01 --title "First Story" --aspect 16:9
+
 # Scaffold a new reusable asset (characters | props | sets | materials | geometry_nodes)
 py -3.13 scripts/new_asset.py characters hero_bot
 
@@ -42,7 +45,8 @@ git lfs ls-files
 ```text
 .agents/skills/   28 vendored Blender Agent Skills (45 headless tools, MIT)
 .github/          CI validation (skills, helper scripts, JSON config)
-assets/           Reusable studio library (characters, props, sets, materials, GN, textures, audio, fonts)
+assets/           Reusable studio library (characters, props, sets, materials, GN, textures, audio/vo|sfx|music, fonts)
+episodes/         Per-episode story, script, shot list & voice manifests (+ _template/)
 shots/            Per-sequence shot folders + _template/
 scenes/           Lookdev, staging & sandbox .blend files
 editing/          VSE timelines & animatics
