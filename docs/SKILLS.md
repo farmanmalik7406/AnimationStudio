@@ -62,6 +62,19 @@ py -3.13 .agents/skills/blender-core/scripts/run_in_blender.py --blend path/to/s
 | `blender-video-editing` | Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move. |
 | `blender-weather-fx` | Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning. |
 
+## Additional Style & Character Specialist Skills (6 Skills)
+
+Vendored from [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (MIT License) for character anatomy, realism, appeal, horror mood, and cinematography:
+
+| Skill | Focus |
+| --- | --- |
+| `character-artist` | Human anatomy, proportions, facial topology, and deformation edge loops |
+| `realistic-style` | Real-world scale, PBR accuracy, skin/micro-detail realism, cinematic lighting |
+| `stylized-style` | Appealing stylized proportions, shapes, and lookdev |
+| `cartoon-style` | Exaggeration, squash-and-stretch, expressive cartoon appeal |
+| `horror-style` | Tension lighting, silhouettes, pacing, and horror reveals |
+| `camera-cinematography` | Lens choices, framing, blocking, and dynamic camera movement |
+
 ## Updating Vendored Skills
 
 ```powershell
